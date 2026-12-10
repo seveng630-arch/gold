@@ -1,40 +1,40 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2026-12-10 15:44:46 WIB",
-    "timestamp_unix": 1796892286
+    "generated_at_wib": "2026-12-10 18:33:14 WIB",
+    "timestamp_unix": 1796902394
   },
   "gold_spot": {
-    "xau_usd": 3796.3,
-    "change_pct": -0.14,
-    "trend_status": "STAGNAN",
-    "spot_idr_gram": 2241402.0,
+    "xau_usd": 3809.8,
+    "change_pct": 0.21,
+    "trend_status": "BULLISH",
+    "spot_idr_gram": 2249373.0,
     "source": "COMEX / Yahoo Finance (GC=F)"
   },
   "antam": {
-    "sell_1g": 2403000,
-    "buyback_1g": 2216000,
-    "spot_idr_gram": 2241402.0,
-    "premium_vs_spot_pct": 7.21,
-    "spread_rp": 187000,
-    "spread_pct": 7.78,
+    "sell_1g": 2411000,
+    "buyback_1g": 2223000,
+    "spot_idr_gram": 2249373.0,
+    "premium_vs_spot_pct": 7.19,
+    "spread_rp": 188000,
+    "spread_pct": 7.8,
     "denominations": {
-      "0.5": 1252000,
-      "1": 2403000,
-      "2": 4766000,
-      "5": 11865000,
-      "10": 23680000,
-      "100": 236100000,
-      "1000": 2358000000
+      "0.5": 1256000,
+      "1": 2411000,
+      "2": 4782000,
+      "5": 11905000,
+      "10": 23760000,
+      "100": 236900000,
+      "1000": 2366000000
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2026-12-10T15:44:46.304749+07:00"
+    "updated_at": "2026-12-10T18:33:14.757308+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
-      "value": 5300.98,
-      "change_pct": 0.73,
+      "value": 5312.35,
+      "change_pct": 0.95,
       "source": "BEI / Yahoo Finance (^JKSE)"
     },
     "bi_rate_pct": 6.0,
@@ -57,8 +57,8 @@
       "source": "FRED (DFII10)"
     },
     "dxy": {
-      "value": 104.94,
-      "change_pct": 0.28,
+      "value": 104.8,
+      "change_pct": 0.14,
       "source": "ICE DXY (DX-Y.NYB)"
     },
     "fed_funds_rate": {
@@ -75,10 +75,10 @@
       "date": "2026-10-01",
       "source": "FRED (CPIAUCSL)"
     },
-    "vix": 21.93,
-    "silver_usd": 45.28,
-    "gold_silver_ratio": 83.85,
-    "wti_oil_usd": 81.69,
+    "vix": 21.18,
+    "silver_usd": 45.92,
+    "gold_silver_ratio": 82.97,
+    "wti_oil_usd": 82.2,
     "us_10y_nominal_yield": 4.94
   },
   "flows_and_positioning": {
@@ -100,22 +100,22 @@
     }
   },
   "technicals": {
-    "sma50": 3950.19,
-    "sma200": 4356.134,
+    "sma50": 3950.46,
+    "sma200": 4356.2015,
     "golden_cross": false,
-    "rsi14": 48.634,
+    "rsi14": 49.6784,
     "macd": {
-      "line": -51.6728,
-      "signal": -84.0991,
-      "histogram": 32.4263
+      "line": -50.5958,
+      "signal": -83.8837,
+      "histogram": 33.2878
     },
     "bollinger": {
-      "upper": 3955.1601,
-      "middle": 3726.375,
-      "lower": 3497.5899
+      "upper": 3956.7814,
+      "middle": 3727.05,
+      "lower": 3497.3186
     },
-    "atr14_usd": 125.9714,
-    "atr14_idr_gram": 74376.0,
+    "atr14_usd": 126.0,
+    "atr14_idr_gram": 74393.0,
     "pivots_usd": {
       "s2": 3666.4667,
       "s1": 3734.1334,
@@ -135,7 +135,7 @@
       "Sep": -1.91,
       "Okt": 0.64,
       "Nov": 1.89,
-      "Des": 2.11
+      "Des": 2.16
     }
   },
   "quantitative": {
@@ -143,34 +143,34 @@
       "30d": {
         "dxy": -0.021,
         "us10y": 0.085,
-        "ihsg": 0.23,
-        "usdidr": -0.019
+        "ihsg": 0.233,
+        "usdidr": -0.02
       },
       "90d": {
-        "dxy": -0.25,
+        "dxy": -0.249,
         "us10y": -0.041,
-        "ihsg": 0.068,
+        "ihsg": 0.07,
         "usdidr": -0.061
       }
     },
     "idr_gold_decomposition": {
       "30d": {
-        "total_idr_pct": -1.04,
-        "world_gold_pct": -2.63,
+        "total_idr_pct": -0.69,
+        "world_gold_pct": -2.29,
         "usdidr_pct": 1.63,
-        "share_from_world_gold_pct": 254.1,
-        "share_from_rupiah_pct": -154.1
+        "share_from_world_gold_pct": 332.8,
+        "share_from_rupiah_pct": -232.8
       },
       "90d": {
-        "total_idr_pct": -11.53,
-        "world_gold_pct": -13.71,
+        "total_idr_pct": -11.22,
+        "world_gold_pct": -13.41,
         "usdidr_pct": 2.53,
-        "share_from_world_gold_pct": 120.4,
-        "share_from_rupiah_pct": -20.4
+        "share_from_world_gold_pct": 121.0,
+        "share_from_rupiah_pct": -21.0
       }
     },
     "sentiment_model": {
-      "score": 53.2,
+      "score": 53.6,
       "weights": {
         "real_yield_10y": "30%",
         "dxy_momentum": "25%",
@@ -181,33 +181,33 @@
       "backtest_20d_win_rate_pct": 68.2
     },
     "monte_carlo_forecast": {
-      "annualized_volatility_pct": 27.38,
+      "annualized_volatility_pct": 27.4,
       "horizon_7d": {
         "days": 7,
-        "bear_p10_idr_gram": 2103353.0,
-        "base_p50_idr_gram": 2230834.0,
-        "bull_p90_idr_gram": 2361567.0,
-        "bear_p10_usd": 3562.3,
-        "base_p50_usd": 3778.2,
-        "bull_p90_usd": 3999.62
+        "bear_p10_idr_gram": 2110979.0,
+        "base_p50_idr_gram": 2238986.0,
+        "bull_p90_idr_gram": 2370262.0,
+        "bear_p10_usd": 3575.21,
+        "base_p50_usd": 3792.01,
+        "bull_p90_usd": 4014.34
       },
       "horizon_30d": {
         "days": 30,
-        "bear_p10_idr_gram": 1921791.0,
-        "base_p50_idr_gram": 2184373.0,
-        "bull_p90_idr_gram": 2456755.0,
-        "bear_p10_usd": 3254.8,
-        "base_p50_usd": 3699.52,
-        "bull_p90_usd": 4160.83
+        "bear_p10_idr_gram": 1929309.0,
+        "base_p50_idr_gram": 2193054.0,
+        "bull_p90_idr_gram": 2466658.0,
+        "bear_p10_usd": 3267.53,
+        "base_p50_usd": 3714.22,
+        "bull_p90_usd": 4177.6
       },
       "horizon_180d": {
         "days": 180,
-        "bear_p10_idr_gram": 1468716.0,
-        "base_p50_idr_gram": 1984775.0,
-        "bull_p90_idr_gram": 2673076.0,
-        "bear_p10_usd": 2487.46,
-        "base_p50_usd": 3361.47,
-        "bull_p90_usd": 4527.2
+        "bear_p10_idr_gram": 1477434.0,
+        "base_p50_idr_gram": 1996846.0,
+        "bull_p90_idr_gram": 2689720.0,
+        "bear_p10_usd": 2502.22,
+        "base_p50_usd": 3381.91,
+        "bull_p90_usd": 4555.39
       }
     }
   },
@@ -1648,9 +1648,9 @@
       "date": "2026-12-10",
       "open": 3857.7,
       "high": 3867.1,
-      "low": 3777.1,
-      "close": 3796.3,
-      "idr_gram": 2241520.0
+      "low": 3776.7,
+      "close": 3809.8,
+      "idr_gram": 2249491.0
     }
   ],
   "economic_calendar": [
@@ -1676,6 +1676,12 @@
     }
   ],
   "gold_news": [
+    {
+      "title": "Video: The Fed Bisa Naik 2X di 2027, Ini Efeknya ke IHSG dan Rupiah",
+      "link": "https://www.cnbcindonesia.com/market/20261210152052-19-792967/video-the-fed-bisa-naik-2x-di-2027-ini-efeknya-ke-ihsg-rupiah",
+      "published": "Thu, 10 Dec 2026 16:05:07 +0700",
+      "source": "CNBC Indonesia"
+    },
     {
       "title": "Ikuti The Fed, Bank Sentral UEA Naikkan Suku Bunga Acuan 25 Bps",
       "link": "https://www.cnbcindonesia.com/market/20261210135738-19-792917/ikuti-the-fed-bank-sentral-uea-naikkan-suku-bunga-acuan-25-bps",
@@ -1707,22 +1713,28 @@
       "source": "CNBC Indonesia"
     },
     {
-      "title": "Video: Abaikan Tekanan Trump, Ini Alasan the Fed Naikkan Bunga 25 bps",
-      "link": "https://www.cnbcindonesia.com/market/20261210105726-19-792846/video-abaikan-tekanan-trump-ini-alasan-the-fed-naikkan-bunga-25-bps",
-      "published": "Thu, 10 Dec 2026 11:02:55 +0700",
-      "source": "CNBC Indonesia"
+      "title": "The Fed Naikkan Suku Bunga, IHSG Diproyeksi Sideways",
+      "link": "https://investasi.kontan.co.id/news/the-fed-naikkan-suku-bunga-ihsg-diproyeksi-sideways",
+      "published": "Thu, 10 Dec 2026 18:11:51 +0700",
+      "source": "Kontan Investasi"
     },
     {
-      "title": "Video: Tok! The Fed Naikkan Bunga Acuan 25 Bps Menjadi 4,00%-4,25%",
-      "link": "https://www.cnbcindonesia.com/market/20261210090054-19-792789/video-tok-the-fed-naikkan-bunga-acuan-25-bps-menjadi-400-425",
-      "published": "Thu, 10 Dec 2026 10:17:40 +0700",
-      "source": "CNBC Indonesia"
+      "title": "Rupiah Dibayangi Tekanan Global pada Kuartal I-2027, Ini Proyeksi Analis",
+      "link": "https://investasi.kontan.co.id/news/rupiah-dibayangi-tekanan-global-pada-kuartal-i-2027-ini-proyeksi-analis",
+      "published": "Thu, 10 Dec 2026 17:48:59 +0700",
+      "source": "Kontan Investasi"
     },
     {
-      "title": "Rupiah Dibuka Menguat, Dolar AS Turun ke Rp18.350",
-      "link": "https://www.cnbcindonesia.com/market/20261210090946-17-792797/rupiah-dibuka-menguat-dolar-as-turun-ke-rp18350",
-      "published": "Thu, 10 Dec 2026 09:12:30 +0700",
-      "source": "CNBC Indonesia"
+      "title": "Harga Emas Spot Tertekan Proyeksi Bunga The Fed, Pelemahan Rupiah Topang Emas Antam",
+      "link": "https://investasi.kontan.co.id/news/harga-emas-spot-tertekan-proyeksi-bunga-the-fed-pelemahan-rupiah-topang-emas-antam",
+      "published": "Thu, 10 Dec 2026 17:48:35 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Berpotensi Bergerak Terbatas, Pelemahan Daya Beli Jadi Sentimen Penekan",
+      "link": "https://investasi.kontan.co.id/news/rupiah-berpotensi-bergerak-terbatas-pelemahan-daya-beli-jadi-sentimen-penekan",
+      "published": "Thu, 10 Dec 2026 17:34:05 +0700",
+      "source": "Kontan Investasi"
     }
   ]
 }
