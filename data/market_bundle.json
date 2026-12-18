@@ -1,35 +1,35 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2026-12-18 20:13:00 WIB",
-    "timestamp_unix": 1797599580
+    "generated_at_wib": "2026-12-18 23:02:20 WIB",
+    "timestamp_unix": 1797609740
   },
   "gold_spot": {
-    "xau_usd": 3676.9,
-    "change_pct": -1.55,
+    "xau_usd": 3652.5,
+    "change_pct": -2.2,
     "trend_status": "BEARISH",
-    "spot_idr_gram": 2181819.0,
+    "spot_idr_gram": 2167340.0,
     "source": "COMEX / Yahoo Finance (GC=F)"
   },
   "antam": {
-    "sell_1g": 2339000,
-    "buyback_1g": 2157000,
-    "spot_idr_gram": 2181819.0,
-    "premium_vs_spot_pct": 7.2,
-    "spread_rp": 182000,
-    "spread_pct": 7.78,
+    "sell_1g": 2323000,
+    "buyback_1g": 2142000,
+    "spot_idr_gram": 2167340.0,
+    "premium_vs_spot_pct": 7.18,
+    "spread_rp": 181000,
+    "spread_pct": 7.79,
     "denominations": {
-      "0.5": 1220000,
-      "1": 2339000,
-      "2": 4638000,
-      "5": 11545000,
-      "10": 23040000,
-      "100": 229700000,
-      "1000": 2294000000
+      "0.5": 1212000,
+      "1": 2323000,
+      "2": 4606000,
+      "5": 11465000,
+      "10": 22880000,
+      "100": 228100000,
+      "1000": 2278000000
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2026-12-18T20:13:00.546660+07:00"
+    "updated_at": "2026-12-18T23:02:20.066058+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
@@ -57,8 +57,8 @@
       "source": "FRED (DFII10)"
     },
     "dxy": {
-      "value": 106.14,
-      "change_pct": 0.09,
+      "value": 106.37,
+      "change_pct": 0.3,
       "source": "ICE DXY (DX-Y.NYB)"
     },
     "fed_funds_rate": {
@@ -75,11 +75,11 @@
       "date": "2026-11-01",
       "source": "FRED (CPIAUCSL)"
     },
-    "vix": 20.74,
-    "silver_usd": 42.86,
-    "gold_silver_ratio": 85.79,
-    "wti_oil_usd": 80.34,
-    "us_10y_nominal_yield": 4.97
+    "vix": 18.69,
+    "silver_usd": 42.58,
+    "gold_silver_ratio": 85.77,
+    "wti_oil_usd": 81.22,
+    "us_10y_nominal_yield": 4.99
   },
   "flows_and_positioning": {
     "cftc_cot": {
@@ -90,32 +90,32 @@
       "source": "CFTC COT Disaggregated/Legacy Report"
     },
     "etf_gld": {
-      "price": 339.19,
-      "change_pct": 1.22,
-      "volume": 7506100
+      "price": 333.46,
+      "change_pct": -1.69,
+      "volume": 3204870
     },
     "etf_iau": {
-      "price": 69.57,
-      "volume": 5352400
+      "price": 68.38,
+      "volume": 2134120
     }
   },
   "technicals": {
-    "sma50": 3893.49,
-    "sma200": 4311.536,
+    "sma50": 3893.002,
+    "sma200": 4311.414,
     "golden_cross": false,
-    "rsi14": 43.3609,
+    "rsi14": 42.012,
     "macd": {
-      "line": -48.5666,
-      "signal": -59.2272,
-      "histogram": 10.6606
+      "line": -50.513,
+      "signal": -59.6164,
+      "histogram": 9.1034
     },
     "bollinger": {
-      "upper": 3861.1496,
-      "middle": 3689.125,
-      "lower": 3517.1004
+      "upper": 3860.6393,
+      "middle": 3687.905,
+      "lower": 3515.1707
     },
-    "atr14_usd": 106.4215,
-    "atr14_idr_gram": 63149.0,
+    "atr14_usd": 107.6215,
+    "atr14_idr_gram": 63861.0,
     "pivots_usd": {
       "s2": 3646.8,
       "s1": 3690.7,
@@ -135,42 +135,42 @@
       "Sep": -1.91,
       "Okt": 0.64,
       "Nov": 1.89,
-      "Des": 1.73
+      "Des": 1.65
     }
   },
   "quantitative": {
     "rolling_correlation": {
       "30d": {
-        "dxy": -0.193,
-        "us10y": 0.18,
-        "ihsg": 0.056,
-        "usdidr": -0.048
+        "dxy": -0.208,
+        "us10y": 0.17,
+        "ihsg": 0.032,
+        "usdidr": -0.042
       },
       "90d": {
-        "dxy": -0.323,
-        "us10y": -0.035,
-        "ihsg": 0.028,
-        "usdidr": -0.058
+        "dxy": -0.33,
+        "us10y": -0.039,
+        "ihsg": 0.021,
+        "usdidr": -0.055
       }
     },
     "idr_gold_decomposition": {
       "30d": {
-        "total_idr_pct": -9.11,
-        "world_gold_pct": -10.64,
-        "usdidr_pct": 1.71,
-        "share_from_world_gold_pct": 117.8,
-        "share_from_rupiah_pct": -17.8
+        "total_idr_pct": -9.96,
+        "world_gold_pct": -11.23,
+        "usdidr_pct": 1.43,
+        "share_from_world_gold_pct": 113.6,
+        "share_from_rupiah_pct": -13.6
       },
       "90d": {
-        "total_idr_pct": -15.16,
-        "world_gold_pct": -17.81,
-        "usdidr_pct": 3.22,
-        "share_from_world_gold_pct": 119.3,
-        "share_from_rupiah_pct": -19.3
+        "total_idr_pct": -15.95,
+        "world_gold_pct": -18.36,
+        "usdidr_pct": 2.94,
+        "share_from_world_gold_pct": 116.7,
+        "share_from_rupiah_pct": -16.7
       }
     },
     "sentiment_model": {
-      "score": 51.6,
+      "score": 44.3,
       "weights": {
         "real_yield_10y": "30%",
         "dxy_momentum": "25%",
@@ -181,33 +181,33 @@
       "backtest_20d_win_rate_pct": 67.6
     },
     "monte_carlo_forecast": {
-      "annualized_volatility_pct": 28.59,
+      "annualized_volatility_pct": 29.2,
       "horizon_7d": {
         "days": 7,
-        "bear_p10_idr_gram": 2034390.0,
-        "base_p50_idr_gram": 2163293.0,
-        "bull_p90_idr_gram": 2295822.0,
-        "bear_p10_usd": 3438.01,
-        "base_p50_usd": 3655.85,
-        "bull_p90_usd": 3879.82
+        "bear_p10_idr_gram": 2012313.0,
+        "base_p50_idr_gram": 2142612.0,
+        "bull_p90_idr_gram": 2276748.0,
+        "bear_p10_usd": 3409.97,
+        "base_p50_usd": 3630.76,
+        "bull_p90_usd": 3858.07
       },
       "horizon_30d": {
         "days": 30,
-        "bear_p10_idr_gram": 1846832.0,
-        "base_p50_idr_gram": 2111051.0,
-        "bull_p90_idr_gram": 2386616.0,
-        "bear_p10_usd": 3121.05,
-        "base_p50_usd": 3567.57,
-        "bull_p90_usd": 4033.26
+        "bear_p10_idr_gram": 1822408.0,
+        "base_p50_idr_gram": 2089060.0,
+        "bull_p90_idr_gram": 2367919.0,
+        "bear_p10_usd": 3088.16,
+        "base_p50_usd": 3540.02,
+        "bull_p90_usd": 4012.56
       },
       "horizon_180d": {
         "days": 180,
-        "bear_p10_idr_gram": 1372505.0,
-        "base_p50_idr_gram": 1879531.0,
-        "bull_p90_idr_gram": 2564761.0,
-        "bear_p10_usd": 2319.46,
-        "base_p50_usd": 3176.31,
-        "bull_p90_usd": 4334.31
+        "bear_p10_idr_gram": 1342801.0,
+        "base_p50_idr_gram": 1851178.0,
+        "bull_p90_idr_gram": 2542810.0,
+        "bear_p10_usd": 2275.44,
+        "base_p50_usd": 3136.92,
+        "bull_p90_usd": 4308.92
       }
     }
   },
@@ -1646,11 +1646,11 @@
     },
     {
       "date": "2026-12-18",
-      "open": 3675.7,
+      "open": 3717.5,
       "high": 3731.8,
-      "low": 3661.0,
-      "close": 3676.9,
-      "idr_gram": 2175748.0
+      "low": 3644.2,
+      "close": 3652.5,
+      "idr_gram": 2155439.0
     }
   ],
   "economic_calendar": [
