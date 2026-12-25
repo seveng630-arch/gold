@@ -1,8 +1,8 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2026-12-25 21:11:53 WIB",
-    "timestamp_unix": 1798207913
+    "generated_at_wib": "2026-12-26 00:00:43 WIB",
+    "timestamp_unix": 1798218043
   },
   "gold_spot": {
     "xau_usd": 3646.7,
@@ -29,7 +29,7 @@
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2026-12-25T21:11:53.301948+07:00"
+    "updated_at": "2026-12-26T00:00:43.956617+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
@@ -1687,6 +1687,54 @@
       "link": "https://www.cnbcindonesia.com/market/20261224102154-17-796993/petani-ri-temukan-emas-16-kilogram-di-sawah-warga-kampung-heboh",
       "published": "Thu, 24 Dec 2026 12:45:00 +0700",
       "source": "CNBC Indonesia"
+    },
+    {
+      "title": "Ekonom Ini Prediksi Rupiah Rp 18.500-Rp 19.300 per Dolar AS pada Semester I-2027",
+      "link": "https://investasi.kontan.co.id/news/ekonom-ini-prediksi-rupiah-rp-18500-rp-19300-per-dolar-as-pada-semester-i-2027",
+      "published": "Fri, 25 Dec 2026 13:24:56 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Berisiko Sentuh Level Rp 19.000 pada 2027, Ini Faktor Pemicunya",
+      "link": "https://investasi.kontan.co.id/news/rupiah-berisiko-sentuh-level-rp-19000-pada-2027-ini-faktor-pemicunya",
+      "published": "Fri, 25 Dec 2026 09:02:50 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12)",
+      "link": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512",
+      "published": "Fri, 25 Dec 2026 07:31:44 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Harga Emas Terkoreksi 34%, Ini Saham Tambang Emas yang Layak Dicermati",
+      "link": "https://investasi.kontan.co.id/news/harga-emas-terkoreksi-34-ini-saham-tambang-emas-yang-layak-dicermati",
+      "published": "Thu, 24 Dec 2026 19:23:10 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Faktor Domestik Lebih Dominan, Rupiah Berisiko Tembus Rp 19.000 pada 2027",
+      "link": "https://investasi.kontan.co.id/news/faktor-domestik-lebih-dominan-rupiah-berisiko-tembus-rp-19000-pada-2027",
+      "published": "Thu, 24 Dec 2026 18:14:53 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Kenaikan BI Rate Belum Cukup Dongkrak Rupiah, Ini Faktor Penekan pada 2027",
+      "link": "https://investasi.kontan.co.id/news/kenaikan-bi-rate-belum-cukup-dongkrak-rupiah-ini-faktor-penekan-pada-2027",
+      "published": "Thu, 24 Dec 2026 16:02:59 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Ditutup Menguat ke Rp 18.430 per Dolar AS Kamis (24/12), Ini Gerak Valas Asia",
+      "link": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18430-per-dolar-as-kamis-2412-ini-gerak-valas-asia",
+      "published": "Thu, 24 Dec 2026 15:49:35 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Berpeluang Menguat Terbatas Pekan Depan, Simak Proyeksinya",
+      "link": "https://investasi.kontan.co.id/news/rupiah-berpeluang-menguat-terbatas-pekan-depan-simak-proyeksinya",
+      "published": "Thu, 24 Dec 2026 14:26:11 +0700",
+      "source": "Kontan Investasi"
     }
   ]
 }
