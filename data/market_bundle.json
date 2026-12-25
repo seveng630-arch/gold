@@ -1,35 +1,35 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2026-12-25 03:07:59 WIB",
-    "timestamp_unix": 1798142879
+    "generated_at_wib": "2026-12-25 15:02:25 WIB",
+    "timestamp_unix": 1798185745
   },
   "gold_spot": {
     "xau_usd": 3646.7,
     "change_pct": 0.78,
     "trend_status": "BULLISH",
-    "spot_idr_gram": 2161180.0,
+    "spot_idr_gram": 2160656.0,
     "source": "COMEX / Yahoo Finance (GC=F)"
   },
   "antam": {
-    "sell_1g": 2317000,
-    "buyback_1g": 2136000,
-    "spot_idr_gram": 2161180.0,
-    "premium_vs_spot_pct": 7.21,
+    "sell_1g": 2316000,
+    "buyback_1g": 2135000,
+    "spot_idr_gram": 2160656.0,
+    "premium_vs_spot_pct": 7.19,
     "spread_rp": 181000,
-    "spread_pct": 7.81,
+    "spread_pct": 7.82,
     "denominations": {
       "0.5": 1208000,
-      "1": 2317000,
-      "2": 4594000,
-      "5": 11435000,
-      "10": 22820000,
-      "100": 227500000,
-      "1000": 2272000000
+      "1": 2316000,
+      "2": 4592000,
+      "5": 11430000,
+      "10": 22810000,
+      "100": 227400000,
+      "1000": 2271000000
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2026-12-25T03:07:59.846048+07:00"
+    "updated_at": "2026-12-25T15:02:25.884193+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
@@ -40,12 +40,12 @@
     "bi_rate_pct": 6.0,
     "indonesia_inflation_yoy_pct": 1.71,
     "fx_to_idr": {
-      "USD": 18433.16,
-      "EUR": 19683.11,
-      "SGD": 14166.42,
-      "JPY": 113.92,
-      "CNY": 2746.53,
-      "HKD": 2352.44
+      "USD": 18428.69,
+      "EUR": 19725.19,
+      "SGD": 14185.54,
+      "JPY": 113.8,
+      "CNY": 2755.2,
+      "HKD": 2351.17
     }
   },
   "macro_drivers": {
@@ -76,8 +76,8 @@
       "source": "FRED (CPIAUCSL)"
     },
     "vix": 14.82,
-    "silver_usd": 42.75,
-    "gold_silver_ratio": 85.3,
+    "silver_usd": 42.42,
+    "gold_silver_ratio": 85.96,
     "wti_oil_usd": 80.93,
     "us_10y_nominal_yield": 5.03
   },
@@ -92,11 +92,11 @@
     "etf_gld": {
       "price": 332.44,
       "change_pct": 0.34,
-      "volume": 2867156
+      "volume": 2932900
     },
     "etf_iau": {
       "price": 68.17,
-      "volume": 2865317
+      "volume": 2872600
     }
   },
   "technicals": {
@@ -115,7 +115,7 @@
       "lower": 3569.5514
     },
     "atr14_usd": 89.7714,
-    "atr14_idr_gram": 53202.0,
+    "atr14_idr_gram": 53189.0,
     "pivots_usd": {
       "s2": 3553.5335,
       "s1": 3586.0668,
@@ -141,36 +141,36 @@
   "quantitative": {
     "rolling_correlation": {
       "30d": {
-        "dxy": -0.106,
-        "us10y": 0.385,
-        "ihsg": 0.202,
-        "usdidr": -0.227
+        "dxy": -0.109,
+        "us10y": 0.388,
+        "ihsg": 0.205,
+        "usdidr": -0.224
       },
       "90d": {
-        "dxy": -0.282,
-        "us10y": -0.027,
-        "ihsg": 0.033,
-        "usdidr": -0.055
+        "dxy": -0.277,
+        "us10y": -0.042,
+        "ihsg": 0.028,
+        "usdidr": -0.047
       }
     },
     "idr_gold_decomposition": {
       "30d": {
-        "total_idr_pct": -2.37,
-        "world_gold_pct": -6.17,
-        "usdidr_pct": 4.05,
-        "share_from_world_gold_pct": 265.7,
-        "share_from_rupiah_pct": -165.7
+        "total_idr_pct": -4.3,
+        "world_gold_pct": -5.35,
+        "usdidr_pct": 1.11,
+        "share_from_world_gold_pct": 125.1,
+        "share_from_rupiah_pct": -25.1
       },
       "90d": {
-        "total_idr_pct": -19.49,
-        "world_gold_pct": -22.09,
-        "usdidr_pct": 3.33,
-        "share_from_world_gold_pct": 115.1,
-        "share_from_rupiah_pct": -15.1
+        "total_idr_pct": -18.99,
+        "world_gold_pct": -22.37,
+        "usdidr_pct": 4.36,
+        "share_from_world_gold_pct": 120.3,
+        "share_from_rupiah_pct": -20.3
       }
     },
     "sentiment_model": {
-      "score": 48.0,
+      "score": 47.6,
       "weights": {
         "real_yield_10y": "30%",
         "dxy_momentum": "25%",
@@ -181,33 +181,33 @@
       "backtest_20d_win_rate_pct": 66.9
     },
     "monte_carlo_forecast": {
-      "annualized_volatility_pct": 25.93,
+      "annualized_volatility_pct": 25.15,
       "horizon_7d": {
         "days": 7,
-        "bear_p10_idr_gram": 2021358.0,
-        "base_p50_idr_gram": 2137177.0,
-        "bull_p90_idr_gram": 2255588.0,
-        "bear_p10_usd": 3426.79,
-        "base_p50_usd": 3623.13,
-        "bull_p90_usd": 3823.87
+        "bear_p10_idr_gram": 2033881.0,
+        "base_p50_idr_gram": 2146812.0,
+        "bull_p90_idr_gram": 2262079.0,
+        "bear_p10_usd": 3433.42,
+        "base_p50_usd": 3624.06,
+        "bull_p90_usd": 3818.64
       },
       "horizon_30d": {
         "days": 30,
-        "bear_p10_idr_gram": 1843850.0,
-        "base_p50_idr_gram": 2081571.0,
-        "bull_p90_idr_gram": 2326564.0,
-        "bear_p10_usd": 3125.86,
-        "base_p50_usd": 3528.87,
-        "bull_p90_usd": 3944.2
+        "bear_p10_idr_gram": 1860786.0,
+        "base_p50_idr_gram": 2093032.0,
+        "bull_p90_idr_gram": 2331546.0,
+        "bear_p10_usd": 3141.22,
+        "base_p50_usd": 3533.27,
+        "bull_p90_usd": 3935.91
       },
       "horizon_180d": {
         "days": 180,
-        "bear_p10_idr_gram": 1370679.0,
-        "base_p50_idr_gram": 1822894.0,
-        "bull_p90_idr_gram": 2416530.0,
-        "bear_p10_usd": 2323.7,
-        "base_p50_usd": 3090.33,
-        "bull_p90_usd": 4096.72
+        "bear_p10_idr_gram": 1397489.0,
+        "base_p50_idr_gram": 1842657.0,
+        "bull_p90_idr_gram": 2422075.0,
+        "bear_p10_usd": 2359.12,
+        "base_p50_usd": 3110.61,
+        "bull_p90_usd": 4088.74
       }
     }
   },
@@ -1650,7 +1650,7 @@
       "high": 3677.6,
       "low": 3621.4,
       "close": 3646.7,
-      "idr_gram": 2151078.0
+      "idr_gram": 2163037.0
     }
   ],
   "economic_calendar": [
@@ -1683,10 +1683,58 @@
       "source": "CNBC Indonesia"
     },
     {
-      "title": "Video: Rupiah Tembus Rp18.440, Bank Dunia Soroti Risiko Keuangan RI",
-      "link": "https://www.cnbcindonesia.com/market/20261223143506-19-796793/video-rupiah-tembus-rp18440-bank-dunia-soroti-risiko-keuangan-ri",
-      "published": "Wed, 23 Dec 2026 17:20:39 +0700",
-      "source": "CNBC Indonesia"
+      "title": "Ekonom Ini Prediksi Rupiah Rp 18.500-Rp 19.300 per Dolar AS pada Semester I-2027",
+      "link": "https://investasi.kontan.co.id/news/ekonom-ini-prediksi-rupiah-rp-18500-rp-19300-per-dolar-as-pada-semester-i-2027",
+      "published": "Fri, 25 Dec 2026 13:24:56 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Berisiko Sentuh Level Rp 19.000 pada 2027, Ini Faktor Pemicunya",
+      "link": "https://investasi.kontan.co.id/news/rupiah-berisiko-sentuh-level-rp-19000-pada-2027-ini-faktor-pemicunya",
+      "published": "Fri, 25 Dec 2026 09:02:50 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Harga Emas Antam Hari Ini Naik Rp 2.000 Jadi Rp 2.442.000 Per Gram, Jumat (25/12)",
+      "link": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-naik-rp-2000-jadi-rp-2442000-per-gram-jumat-2512",
+      "published": "Fri, 25 Dec 2026 07:31:44 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Harga Emas Terkoreksi 34%, Ini Saham Tambang Emas yang Layak Dicermati",
+      "link": "https://investasi.kontan.co.id/news/harga-emas-terkoreksi-34-ini-saham-tambang-emas-yang-layak-dicermati",
+      "published": "Thu, 24 Dec 2026 19:23:10 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Faktor Domestik Lebih Dominan, Rupiah Berisiko Tembus Rp 19.000 pada 2027",
+      "link": "https://investasi.kontan.co.id/news/faktor-domestik-lebih-dominan-rupiah-berisiko-tembus-rp-19000-pada-2027",
+      "published": "Thu, 24 Dec 2026 18:14:53 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Kenaikan BI Rate Belum Cukup Dongkrak Rupiah, Ini Faktor Penekan pada 2027",
+      "link": "https://investasi.kontan.co.id/news/kenaikan-bi-rate-belum-cukup-dongkrak-rupiah-ini-faktor-penekan-pada-2027",
+      "published": "Thu, 24 Dec 2026 16:02:59 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Ditutup Menguat ke Rp 18.430 per Dolar AS Kamis (24/12), Ini Gerak Valas Asia",
+      "link": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-ke-rp-18430-per-dolar-as-kamis-2412-ini-gerak-valas-asia",
+      "published": "Thu, 24 Dec 2026 15:49:35 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Rupiah Berpeluang Menguat Terbatas Pekan Depan, Simak Proyeksinya",
+      "link": "https://investasi.kontan.co.id/news/rupiah-berpeluang-menguat-terbatas-pekan-depan-simak-proyeksinya",
+      "published": "Thu, 24 Dec 2026 14:26:11 +0700",
+      "source": "Kontan Investasi"
+    },
+    {
+      "title": "Kualitas Cadev Disorot, Rupiah Diprediksi Rp 18.550 per Dolar AS Pekan Depan",
+      "link": "https://investasi.kontan.co.id/news/kualitas-cadev-disorot-rupiah-diprediksi-rp-18550-per-dolar-as-pekan-depan",
+      "published": "Thu, 24 Dec 2026 13:52:09 +0700",
+      "source": "Kontan Investasi"
     }
   ]
 }
