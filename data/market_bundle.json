@@ -1,8 +1,8 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2027-01-01 15:52:49 WIB",
-    "timestamp_unix": 1798793569
+    "generated_at_wib": "2027-01-01 22:15:43 WIB",
+    "timestamp_unix": 1798816543
   },
   "gold_spot": {
     "xau_usd": 3596.7,
@@ -29,7 +29,7 @@
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2027-01-01T15:52:49.892152+07:00"
+    "updated_at": "2027-01-01T22:15:43.444057+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
@@ -1686,18 +1686,6 @@
       "title": "Video: Kilas Balik 2026: MSCI - Dolar AS Perkasa Hantam IHSG dan Rupiah",
       "link": "https://www.cnbcindonesia.com/market/20261231163524-19-798900/video-kilas-balik-2026-msci--dolar-as-perkasa-hantam-ihsg-rupiah",
       "published": "Thu, 31 Dec 2026 17:10:54 +0700",
-      "source": "CNBC Indonesia"
-    },
-    {
-      "title": "Nilai Tukar Rupiah Tutup Tahun 2026 di Level Rp18.400/US$",
-      "link": "https://www.cnbcindonesia.com/market/20261231144620-17-798838/nilai-tukar-rupiah-tutup-tahun-2026-di-level-rp18400-us-",
-      "published": "Thu, 31 Dec 2026 15:01:39 +0700",
-      "source": "CNBC Indonesia"
-    },
-    {
-      "title": "Prioritas BI 2027: Stabilkan Rupiah hingga Bawa Masuk Dana Asing ke RI",
-      "link": "https://www.cnbcindonesia.com/market/20261231110505-17-798716/prioritas-bi-2027-stabilkan-rupiah-hingga-bawa-masuk-dana-asing-ke-ri",
-      "published": "Thu, 31 Dec 2026 14:10:20 +0700",
       "source": "CNBC Indonesia"
     }
   ]
