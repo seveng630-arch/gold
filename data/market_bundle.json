@@ -1,8 +1,8 @@
 {
   "meta": {
     "brand": "DELANOGOLD",
-    "generated_at_wib": "2027-01-02 00:54:59 WIB",
-    "timestamp_unix": 1798826099
+    "generated_at_wib": "2027-01-02 04:25:14 WIB",
+    "timestamp_unix": 1798838714
   },
   "gold_spot": {
     "xau_usd": 3596.7,
@@ -29,7 +29,7 @@
     },
     "source": "PT Antam Tbk (Logam Mulia)",
     "status": "FALLBACK_ESTIMATE",
-    "updated_at": "2027-01-02T00:54:59.103569+07:00"
+    "updated_at": "2027-01-02T04:25:14.723431+07:00"
   },
   "indonesia_economy": {
     "ihsg": {
